@@ -1,0 +1,187 @@
+{
+  "main": {
+    "id": "f22445035b5cb3c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "15e62c2affe8428e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "71ccc1258f0c6b0f",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a79ab4179f834cf4",
+    "type": "split",
+    "children": [
+      {
+        "id": "1aece2915699aa7e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f55b56be46c8ea6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "4972656436600e90",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d2f817552d8cdaf5",
+    "type": "split",
+    "children": [
+      {
+        "id": "b90ad3d03eeb00bb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b8624f25f49bb02",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "UnityUI.assets/image-20250612133944012.png",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "image-20250612133944012 的反向链接列表"
+            }
+          },
+          {
+            "id": "964bbc9c12c0cec8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "UnityUI.assets/image-20250612133944012.png",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "image-20250612133944012 的出链列表"
+            }
+          },
+          {
+            "id": "bbe69ca3202f782f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "3071966002890b43",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "c5f1b937cf3b0ebc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "UnityUI.assets/image-20250612133944012.png",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "image-20250612133944012 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "71ccc1258f0c6b0f",
+  "lastOpenFiles": [
+    "未命名 4.base",
+    "未命名 3.base",
+    "未命名 2.base",
+    "未命名 1.base",
+    "未命名.base",
+    "未命名",
+    "疯狂割草.md",
+    "未命名.md",
+    "c#编程第二季.md",
+    "UnityUI.assets/image-20250612133944012.png",
+    "UnityUI.assets/image-20250612133645159.png",
+    "UnityUI.assets/image-20250611201941455.png",
+    "古墓探险.md",
+    "论文公式.md",
+    "面试八股.md"
+  ]
+}
