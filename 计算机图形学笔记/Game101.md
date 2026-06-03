@@ -4,7 +4,7 @@ GUI：GraphicalUserInterface就是图形用户接口
 
 课程目录：
 
-# ![image-20260410212443974](D:\Documentation\计算机图形学笔记\assets\image-20260410212443974.png)光栅化
+# ![image-20260410212443974](assets/image-20260410212443974.png)光栅化
 
 几何
 
@@ -17,19 +17,19 @@ GUI：GraphicalUserInterface就是图形用户接口
 >
 > - 叉乘的作用：判断两向量的相对方向，如果BxA得负，那么A向量在B的右侧
 
-![image-20260410215745909](D:\Documentation\计算机图形学笔记\assets\image-20260410215745909.png)
+![image-20260410215745909](assets/image-20260410215745909.png)
 
 > - 线性变换：向量A可以通过以下方式变换到另一个向量B，那么此变换被称为线性变换
->   ![image-20260411133455253](D:\Documentation\计算机图形学笔记\assets\image-20260411133455253.png)
+>   ![image-20260411133455253](assets/image-20260411133455253.png)
 
 - ==使用三个数表示二维向量或点==
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260411134542947.png" alt="image-20260411134542947" style="zoom: 50%;" />
+<img src="assets/image-20260411134542947.png" alt="image-20260411134542947" style="zoom: 50%;" />
 
 > 为什么使用以上的方式区别点和向量？
 > 因为向量平移不会改变自己，因此使用（x，y，0）表示向量不受平移影响，而点会受平移影响
 > 并且这样定义，完全复合向量和点的加减规则，注：两点相加结果为两点的中点
-> <img src="D:\Documentation\计算机图形学笔记\assets\image-20260411135005683.png" alt="image-20260411135005683" style="zoom:50%;" />
+> <img src="assets/image-20260411135005683.png" alt="image-20260411135005683" style="zoom:50%;" />
 
 - 约定俗成的规则：相机的位置及角度：（0，0，0）位置朝向-Z轴，正上方为Y轴
 
@@ -69,10 +69,10 @@ GUI：GraphicalUserInterface就是图形用户接口
 ==难点：透视投影的坐标变换==
 
 首先使用如下图所示的情况计算出挤压后的x，y坐标与原坐标的关系，然后再推出变换矩阵的第一种形态,再由近裁剪面和远裁剪面中心点在挤压过程中不变的特性，进而得出
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260411173523445.png" alt="image-20260411173523445" style="zoom: 33%;" /><img src="D:\Documentation\计算机图形学笔记\assets\image-20260411173620098.png" alt="image-20260411173620098" style="zoom: 33%;" />
+<img src="assets/image-20260411173523445.png" alt="image-20260411173523445" style="zoom: 33%;" /><img src="assets/image-20260411173620098.png" alt="image-20260411173620098" style="zoom: 33%;" />
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260411173637458.png" alt="image-20260411173637458" style="zoom: 33%;" /><img src="D:\Documentation\计算机图形学笔记\assets\image-20260411173912570.png" alt="image-20260411173912570" style="zoom:33%;" />
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260412143504368.png" alt="image-20260412143504368" style="zoom:33%;" />
+<img src="assets/image-20260411173637458.png" alt="image-20260411173637458" style="zoom: 33%;" /><img src="assets/image-20260411173912570.png" alt="image-20260411173912570" style="zoom:33%;" />
+<img src="assets/image-20260412143504368.png" alt="image-20260412143504368" style="zoom:33%;" />
 
 ### 傅里叶变换相关
 
@@ -80,7 +80,7 @@ GUI：GraphicalUserInterface就是图形用户接口
 
 对于不同频率的函数进行相同频率的采样，会得出不同效果的函数复原，并且频率越高的函数，复原度越低。
 ![[Pasted image 20260502154758.png]]
-![image-20260412171854400](D:\Documentation\计算机图形学笔记\assets\image-20260412171854400.png)
+![image-20260412171854400](assets/image-20260412171854400.png)
 
 **走样问题可以总结如下：**
 
@@ -113,7 +113,7 @@ GUI：GraphicalUserInterface就是图形用户接口
 
 #### 抗锯齿的底层逻辑
 
-![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture6/20.jpg?raw=true)
+![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture6/20.jpg)
 
 ==可以看笔记：[GAMES101 Lecture 6 Rasterization 2  (Antialiasing and Z-Buffering) | Doraemonzzz](https://doraemonzzz.com/2022/09/17/2022-9-17-GAMES101-Lecture-6-Rasterization-2/#反走样-pre-filter)==
 
@@ -126,7 +126,7 @@ GUI：GraphicalUserInterface就是图形用户接口
 
 #### 图片的频域
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260412174001566.png" alt="image-20260412174001566" style="zoom: 50%;" />
+<img src="assets/image-20260412174001566.png" alt="image-20260412174001566" style="zoom: 50%;" />
 
 - 下边是图片经过**傅里叶变换（Fourier Transform）后得到的频域（频率域）**，也可称之为**频谱域（傅里叶域 / 空间频域）**，在信号处理语境中也常直接称其为**频谱（傅里叶频谱 / 空间频谱）**。
 
@@ -179,7 +179,7 @@ $$\lambda_A + \lambda_B + \lambda_C = 1$$
 
 使用多个基础模型进行合、并、差来表示出一个复杂模型
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260422214308986.png" alt="image-20260422214308986" style="zoom:67%;" />
+<img src="assets/image-20260422214308986.png" alt="image-20260422214308986" style="zoom:67%;" />
 
 ##### 距离函数表示
 
@@ -187,15 +187,15 @@ $$\lambda_A + \lambda_B + \lambda_C = 1$$
 
   以往都是通过函数是描述的几何表面的点与空间的关系，而距离函数描述的是空间中的所有点和该几何表面的关系。
 
-  <img src="D:\Documentation\计算机图形学笔记\assets\image-20260422220715823.png" alt="image-20260422220715823" style="zoom:50%;" />
+  <img src="assets/image-20260422220715823.png" alt="image-20260422220715823" style="zoom:50%;" />
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260422220347523.png" alt="image-20260422220347523" style="zoom: 50%;" />
+<img src="assets/image-20260422220347523.png" alt="image-20260422220347523" style="zoom: 50%;" />
 
 ##### 水平集：
 
 一种距离函数的表示方法
 
-![image-20260422221442893](D:\Documentation\计算机图形学笔记\assets\image-20260422221442893.png)
+![image-20260422221442893](assets/image-20260422221442893.png)
 
 #### 显示表示：
 
@@ -203,9 +203,9 @@ $$\lambda_A + \lambda_B + \lambda_C = 1$$
 
 - 这同样也是2D到3D映射的一种方式，因为Uv很显然是一个平面区域
 
-- 优缺点正好与以上相反。<img src="D:\Documentation\计算机图形学笔记\assets\image-20260422213923925.png" alt="image-20260422213923925" style="zoom:67%;" />
+- 优缺点正好与以上相反。<img src="assets/image-20260422213923925.png" alt="image-20260422213923925" style="zoom:67%;" />
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260422213043252.png" alt="image-20260422213043252" style="zoom:67%;" />
+<img src="assets/image-20260422213043252.png" alt="image-20260422213043252" style="zoom:67%;" />
 
 # Lecture11课程
 
@@ -233,7 +233,7 @@ $$\lambda_A + \lambda_B + \lambda_C = 1$$
 - 经常转换成多边形网格；
 - 难以在采样不足的区域中绘制；
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/01.jpg?raw=true" alt="img" style="zoom:67%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/01.jpg" alt="img" style="zoom:67%;" />
 
 ### 多边形网格
 
@@ -242,7 +242,7 @@ $$\lambda_A + \lambda_B + \lambda_C = 1$$
 - 更复杂的数据结构；
 - 也许是图形学中最常见的表示；
 
-[<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/02.jpg?raw=true" alt="img" style="zoom: 67%;" />](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/02.jpg?raw=true)
+[<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/02.jpg" alt="img" style="zoom: 67%;" />](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/02.jpg)
 
 ## 曲线
 
@@ -252,7 +252,7 @@ $$\lambda_A + \lambda_B + \lambda_C = 1$$
 
 经过四个点的贝塞尔曲线如下：
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/03.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/03.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/03.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/03.jpg)
 
 在P0处的切线为3(P1-P0),在p3处的切线为3(P3-P2),具体如何构造见后续讨论,这里先假设贝塞尔曲线可以描述
 为x(t),t∈[0,1]。
@@ -264,8 +264,8 @@ de Casteljau算法是一个递归算法,以4个点为例,首先对(b0,b1)按比�
 
 其中上标表示**第几次迭代**，下表表示在**当前迭代中，这个点的序号**
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425205246206.png" alt="image-20260425205246206" style="zoom:67%;" />
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425205013348.png" alt="image-20260425205013348" style="zoom:50%;" />
+<img src="assets/image-20260425205246206.png" alt="image-20260425205246206" style="zoom:67%;" />
+<img src="assets/image-20260425205013348.png" alt="image-20260425205013348" style="zoom:50%;" />
 
 #### 贝塞尔曲线的性质
 
@@ -276,7 +276,7 @@ x′=Ax+b
 - Ax：**线性变换**（旋转、缩放、错切、翻转）
 - +b：**平移**
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425211028542.png" alt="image-20260425211028542" style="zoom: 67%;" />
+<img src="assets/image-20260425211028542.png" alt="image-20260425211028542" style="zoom: 67%;" />
 
 其中凸包的就是能抱住指定数量的几何形体的多边形。
 
@@ -284,20 +284,20 @@ x′=Ax+b
 
 如果控制点太多，那么曲线很难控制：
 
-![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/06.jpg?raw=true)
+![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/06.jpg)
 
 相反，更好的方式是连接许多低阶贝塞尔曲线，分段三次贝塞尔曲线是最常用的技术，保证每段使用四个控制点，如下是五段组成的一个曲线
 
-![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/07.jpg?raw=true)
+![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/07.jpg)
 
 这里比较重要的问题是如何保证连起来的曲线的连续性，假设有两个贝塞尔曲线：
 
 那么C^0^连续是a~n~=b^0^(端点相同)
 
-![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/10.jpg?raw=true)
+![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/10.jpg)
 
 那么C^1^连续是a~n~=b^0^=1/2(a~n-1~+b~1~)(端点切线相同)，也就是导数连续，还有C^2^连续，也就是二阶导连续
-![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/09.jpg?raw=true)
+![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/09.jpg)
 
 ### 其他曲线
 
@@ -322,21 +322,21 @@ x′=Ax+b
 ### 贝塞尔曲面
 
 将贝塞尔曲线推广到曲面：
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture11/11.jpg?raw=true" alt="img" style="zoom:50%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture11/11.jpg" alt="img" style="zoom:50%;" />
 
 认为网格有四行，每行上都有四个控制点
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425214003382.png" alt="image-20260425214003382" style="zoom: 50%;" />
+<img src="assets/image-20260425214003382.png" alt="image-20260425214003382" style="zoom: 50%;" />
 
 然后得到四个曲线
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425214022719.png" alt="image-20260425214022719" style="zoom: 50%;" />
+<img src="assets/image-20260425214022719.png" alt="image-20260425214022719" style="zoom: 50%;" />
 
 每个曲线上，在不同的时间t都会有不同的位置，然后再取这四条曲线上的X(t),Y(t),Z(t),W(t)作为四个控制点，然后就能再画出蓝色的线，这样就可以得到曲面了
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425214414355.png" alt="image-20260425214414355" style="zoom: 50%;" />
+<img src="assets/image-20260425214414355.png" alt="image-20260425214414355" style="zoom: 50%;" />
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260425214459151.png" alt="image-20260425214459151" style="zoom: 50%;" />
+<img src="assets/image-20260425214459151.png" alt="image-20260425214459151" style="zoom: 50%;" />
 
 # Lecture12课程
 
@@ -350,15 +350,15 @@ x′=Ax+b
 
 网格细分是指上采样，即增加分辨率：
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/01.jpg?raw=true" alt="img" style="zoom: 80%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/01.jpg" alt="img" style="zoom: 80%;" />
 
 网格简化是指下采样，即降低分别率，并且尽量保持形状：
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/02.jpg?raw=true" alt="img" style="zoom: 80%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/02.jpg" alt="img" style="zoom: 80%;" />
 
 网格正则化（使用相同的三角形，修改样本分布以提高质量）：
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/03.jpg?raw=true" alt="img" style="zoom: 80%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/03.jpg" alt="img" style="zoom: 80%;" />
 
 ## 网格细分
 
@@ -371,21 +371,21 @@ Loop细分是三角形网格的常用细分规则：
 
 例子：
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/04.jpg?raw=true" alt="img" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/04.jpg" alt="img" style="zoom:80%;" />
 
 - 将每个三角形一分为四；
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/05.jpg?raw=true" alt="img" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/05.jpg" alt="img" style="zoom:80%;" />
 
 #### 更新
 
-- 对于新顶点，更新策略为：<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427201535965.png" alt="image-20260427201535965" style="zoom: 67%;" />
+- 对于新顶点，更新策略为：<img src="assets/image-20260427201535965.png" alt="image-20260427201535965" style="zoom: 67%;" />
 
-![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/07.jpg?raw=true)
+![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/07.jpg)
 
 - 对于旧顶点（例如此处的6度顶点）：其中n为点的度（也就是连了几条边），
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427201624718.png" alt="image-20260427201624718" style="zoom: 50%;" />
+<img src="assets/image-20260427201624718.png" alt="image-20260427201624718" style="zoom: 50%;" />
 
 Loop只能对三角形做细分，更一般的情景只能用其他算法
 
@@ -402,7 +402,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 - 紫色的点是奇异点，即有2个奇异点；
 
-  <img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/10.jpg?raw=true" alt="img" style="zoom: 80%;" />
+  <img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/10.jpg" alt="img" style="zoom: 80%;" />
 
 每次细分步骤：
 
@@ -412,7 +412,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 然后就变成了如下效果：
 
-<img src="https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/11.jpg?raw=true" alt="img" style="zoom:80%;" />
+<img src="https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/11.jpg" alt="img" style="zoom:80%;" />
 
 那么一次细分后：
 
@@ -428,8 +428,8 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 再细分后的结果：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427205840612.png" alt="image-20260427205840612" style="zoom: 67%;" />
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427205854772.png" alt="image-20260427205854772" style="zoom: 67%;" />
+<img src="assets/image-20260427205840612.png" alt="image-20260427205840612" style="zoom: 67%;" />
+<img src="assets/image-20260427205854772.png" alt="image-20260427205854772" style="zoom: 67%;" />
 
 #### 更新
 
@@ -441,25 +441,25 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 - 新增的边上的点
 - 原来的点
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427210353179.png" alt="image-20260427210353179" style="zoom:67%;" />
+<img src="assets/image-20260427210353179.png" alt="image-20260427210353179" style="zoom:67%;" />
 
 ## 网格简化
 
 网格简化的目标是在保持整体形状的同时减少网格元素的数量，对于下图，如果在很远处观察3000个三角形的结果和30000个三角形的结果几乎相同：
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/18.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/18.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/18.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/18.jpg)
 
 
 
 那么具体该如何操作呢？一个思路是边坍缩，将边换成一个顶点，然后重新连接：
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/19.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/19.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/19.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/19.jpg)
 
 
 
 那么现在的问题就是该选择哪条边？以下图为例：
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/20.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/20.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/20.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/20.jpg)
 
 
 
@@ -469,7 +469,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 - 新顶点到原三角形平面的距离平方和（L2 距离）最小；
 
-  <img src="D:\Documentation\计算机图形学笔记\assets\image-20260427212126268.png" alt="image-20260427212126268" style="zoom: 80%;" />
+  <img src="assets/image-20260427212126268.png" alt="image-20260427212126268" style="zoom: 80%;" />
 
 根据二次度量误差，我们可以使用如下贪心算法进行边坍缩。
 
@@ -502,7 +502,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 第一步先从在光源处放一个虚拟的摄像机，判断哪些物体可以看到，即计算深度图：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427220136105.png" alt="image-20260427220136105" style="zoom:67%;" />
+<img src="assets/image-20260427220136105.png" alt="image-20260427220136105" style="zoom:67%;" />
 
 #### Pass 2A: 从眼睛看向场景
 
@@ -512,11 +512,11 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 对于摄像机看得到的点，计算该点到光源的深度2，如果深度1=深度2，则表示该点不在阴影中，可以从下图中理解这点：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260427220213807.png" alt="image-20260427220213807" style="zoom:67%;" />
+<img src="assets/image-20260427220213807.png" alt="image-20260427220213807" style="zoom:67%;" />
 
 ### 可视化阴影贴图
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/26.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/26.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/26.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/26.jpg)
 
 
 
@@ -532,7 +532,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 区别：
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/27.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/27.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/27.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/27.jpg)
 
 
 
@@ -543,7 +543,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 软阴影就是半影，以日食图为例：
 
-[![img](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/28.jpg?raw=true)](https://github.com/Doraemonzzz/md-photo/blob/master/GAMES101/lecture12/28.jpg?raw=true)
+[![img](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/28.jpg)](https://raw.githubusercontent.com/Doraemonzzz/md-photo/master/GAMES101/lecture12/28.jpg)
 
 
 
@@ -598,13 +598,13 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 注意到该方法认为光线只弹射一次，所以效果和光栅化产不多，为了解决这点，需要引入Recurisive (Whitted-Style)光线追踪，效果为：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510153117225.png" alt="image-20260510153117225" style="zoom:50%;" />
+<img src="assets/image-20260510153117225.png" alt="image-20260510153117225" style="zoom:50%;" />
 
 ## Recurisive光线追踪
 
 依然考虑光线投射。当光打到玻璃球上，会发生反射和折射，折射光线会再次发生反射和折射，这个过程会发生无限多次，我们在每个弹射点计算着色结果，最后将其累加到像素上：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510153817192.png" alt="image-20260510153817192" style="zoom:50%;" />
+<img src="assets/image-20260510153817192.png" alt="image-20260510153817192" style="zoom:50%;" />
 
 这来再对光线进行分类：
 
@@ -619,15 +619,15 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 #### 光线方程
 
 光线是一条射线，由起点和方向定义：o为起点，d为方向，因为是射线，所以t为如下的范围
-![image-20260510154206542](D:\Documentation\计算机图形学笔记\assets\image-20260510154206542.png)
+![image-20260510154206542](assets/image-20260510154206542.png)
 
 #### 光线和球面的交点
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510155314323.png" alt="image-20260510155314323" style="zoom:67%;" />
+<img src="assets/image-20260510155314323.png" alt="image-20260510155314323" style="zoom:67%;" />
 
 #### 光线和显式平面的交点
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510155631169.png" alt="image-20260510155631169" style="zoom: 67%;" />
+<img src="assets/image-20260510155631169.png" alt="image-20260510155631169" style="zoom: 67%;" />
 
 #### 光线和三角形面的交点
 
@@ -652,17 +652,17 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 - 求解光线和平面的交点；
 - 判断交点是否在三角形内；
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510160407873.png" alt="image-20260510160407873" style="zoom:67%;" />
+<img src="assets/image-20260510160407873.png" alt="image-20260510160407873" style="zoom:67%;" />
 
 ##### 平面方程
 
 通过一个法线和一个点来定义平面
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510160432722.png" alt="image-20260510160432722" style="zoom:67%;" />
+<img src="assets/image-20260510160432722.png" alt="image-20260510160432722" style="zoom:67%;" />
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510162019394.png" alt="image-20260510162019394" style="zoom:67%;" />
+<img src="assets/image-20260510162019394.png" alt="image-20260510162019394" style="zoom:67%;" />
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510162052969.png" alt="image-20260510162052969" style="zoom:67%;" />
+<img src="assets/image-20260510162052969.png" alt="image-20260510162052969" style="zoom:67%;" />
 
 ### 加速光线和表面交点的计算
 
@@ -690,7 +690,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 - 所以首先测试BVol，然后测试对象是否相交；
 
 图示：使用一个简单图形将复杂图形完全包围
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510163355328.png" alt="image-20260510163355328" style="zoom: 67%;" />
+<img src="assets/image-20260510163355328.png" alt="image-20260510163355328" style="zoom: 67%;" />
 
 那么怎么计算光线与盒子的交点呢？
 
@@ -701,7 +701,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
   我们经常使用Axis-Aligned Bounding Box (AABB) (轴对齐包围盒)
   ，即BB的任何一侧都沿x、y或z轴；
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510163519093.png" alt="image-20260510163519093" style="zoom:67%;" />
+<img src="assets/image-20260510163519093.png" alt="image-20260510163519093" style="zoom:67%;" />
 
 所以那就需要计算光线与平行面的交点了。
 
@@ -709,7 +709,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 1、计算与平行面的交点，并取tmin/tmax区间的交集（以2D为例）：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510163707954.png" alt="image-20260510163707954" style="zoom:67%;" />
+<img src="assets/image-20260510163707954.png" alt="image-20260510163707954" style="zoom:67%;" />
 
 求出光线关于x平面和y平面的进入和离开的时间，对两次求得的区间求交集。
 
@@ -721,9 +721,9 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 - tenter = max（tmin），texit = min（tmax）；
 
 那么有三种情况：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510164551916.png" alt="image-20260510164551916" style="zoom:67%;" />
+<img src="assets/image-20260510164551916.png" alt="image-20260510164551916" style="zoom:67%;" />
 
-# Lecture13课程-光线追踪2
+# Lecture14课程-光线追踪2
 
 本讲内容：
 
@@ -745,7 +745,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 ### 预处理
 
 对于空间中的物体，首先找到包围盒，然后将盒子划分为格子，最后判定哪些格子中有物体表面（下图中标记为灰色）：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510172342265.png" alt="image-20260510172342265" style="zoom:67%;" />
+<img src="assets/image-20260510172342265.png" alt="image-20260510172342265" style="zoom:67%;" />
 
 ### 光线场景相交
 
@@ -755,7 +755,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 - 对于每个格子：
   - 测试与在该格子内所有物体的是否相交；
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510172544517.png" alt="image-20260510172544517" style="zoom:67%;" />
+<img src="assets/image-20260510172544517.png" alt="image-20260510172544517" style="zoom:67%;" />
 
 这里有个问题，就是如何高效的判断光线和哪个格子相交，老师给出的方法如下：
 
@@ -765,7 +765,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 这里的整体思路是尽量多做光线和盒子的求交，减少和物体的求交，那么加速效果如何呢？这和格子的分辨率有关。
 
 格子分辨率太大或者太小都不好，于是：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510173155503.png" alt="image-20260510173155503" style="zoom:67%;" />
+<img src="assets/image-20260510173155503.png" alt="image-20260510173155503" style="zoom:67%;" />
 
 ### 小结
 
@@ -777,7 +777,7 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 
 ## 非均匀空间划分
 
-非均匀空间划分是指格子大小不同的划分：<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510173355675.png" alt="image-20260510173355675" style="zoom:67%;" />
+非均匀空间划分是指格子大小不同的划分：<img src="assets/image-20260510173355675.png" alt="image-20260510173355675" style="zoom:67%;" />
 
 说明：
 
@@ -797,11 +797,11 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 这里介绍KD-Tree的例子。
 
 第一次沿竖直方向划分：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510205502135.png" alt="image-20260510205502135" style="zoom:67%;" />
+<img src="assets/image-20260510205502135.png" alt="image-20260510205502135" style="zoom:67%;" />
 
 第二次沿水平方向划分及最终结果：
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510205555978.png" alt="image-20260510205555978" style="zoom:67%;" /><img src="D:\Documentation\计算机图形学笔记\assets\image-20260510205452533.png" alt="image-20260510205452533" style="zoom:67%;" />
+<img src="assets/image-20260510205555978.png" alt="image-20260510205555978" style="zoom:67%;" /><img src="assets/image-20260510205452533.png" alt="image-20260510205452533" style="zoom:67%;" />
 
 这样划分构成了一棵树：
 
@@ -818,13 +818,13 @@ Loop只能对三角形做细分，更一般的情景只能用其他算法
 现在考虑如何遍历KD-Tree。从树的顶端开始
 
 第一步发现和节点A有交点：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510205819516.png" alt="image-20260510205819516" style="zoom: 67%;" />
+<img src="assets/image-20260510205819516.png" alt="image-20260510205819516" style="zoom: 67%;" />
 
 然后判断和A的子节点是否有交点，直到遍历到叶子节点：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510205947782.png" alt="image-20260510205947782" style="zoom:67%;" />
+<img src="assets/image-20260510205947782.png" alt="image-20260510205947782" style="zoom:67%;" />
 
 以此类推，继续进行上述步骤即可：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510210040456.png" alt="image-20260510210040456" style="zoom:80%;" />
+<img src="assets/image-20260510210040456.png" alt="image-20260510210040456" style="zoom:80%;" />
 
 ### 小结
 
@@ -854,13 +854,13 @@ BVH的思路很简单：
 ### 例子
 
 第一步还是引入一个包围盒：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510213254551.png" alt="image-20260510213254551" style="zoom:67%;" />
+<img src="assets/image-20260510213254551.png" alt="image-20260510213254551" style="zoom:67%;" />
 
 第二步将物体划分为两部分，然后分别求出包围盒：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510213321351.png" alt="image-20260510213321351" style="zoom:67%;" />
+<img src="assets/image-20260510213321351.png" alt="image-20260510213321351" style="zoom:67%;" />
 
 以此类推：
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510213347454.png" alt="image-20260510213347454" style="zoom:67%;" />
+<img src="assets/image-20260510213347454.png" alt="image-20260510213347454" style="zoom:67%;" />
 
 ### 小结
 
@@ -914,7 +914,7 @@ BVH的思路很简单：
   - 将物体集划分为不相交的子集；
   - 每个集合的边界框可能在空间上重叠；
 
-<img src="D:\Documentation\计算机图形学笔记\assets\image-20260510215952652.png" alt="image-20260510215952652" style="zoom:67%;" />
+<img src="assets/image-20260510215952652.png" alt="image-20260510215952652" style="zoom:67%;" />
 
 ## 辐射度量学
 
@@ -943,19 +943,67 @@ BVH的思路很简单：
 辐射度量学中的几个基本概念：
 
 - Radiant Energy：是电磁辐射的能量，以焦耳为单位，用如下符号表示：
-  <img src="D:\Documentation\计算机图形学笔记\assets\image-20260510220203641.png" alt="image-20260510220203641" style="zoom:67%;" />
+  <img src="assets/image-20260510220203641.png" alt="image-20260510220203641" style="zoom:67%;" />
 
 - **辐射通量 (Radiant Flux, $\Phi$)**：（power）光源每秒发出的总能量（单位：瓦特 $W$）。
-  <img src="D:\Documentation\计算机图形学笔记\assets\image-20260510220220426.png" alt="image-20260510220220426" style="zoom:67%;" />
+  <img src="assets/image-20260510220220426.png" alt="image-20260510220220426" style="zoom:67%;" />
 
 - **辐射强度 (Radiant Intensity, $I$)**：Radiant Intensity是点光源发出的每单位立体角的功率：
-  <img src="D:\Documentation\计算机图形学笔记\assets\image-20260510220721540.png" alt="image-20260510220721540" style="zoom:67%;" />
+  <img src="assets/image-20260510220721540.png" alt="image-20260510220721540" style="zoom:67%;" />
 
 圆上的角度为2Π，球为4Π。所以辐射强度就是辐射通量/4Π或2Π
 
 - **辐照度 (Irradiance, $E$)**：单位面积的表面接收到的光通量（这就是为什么靠近光源的物体更亮）。
 
-- **辐射率 (Radiance, $L$)**：这是**最重要**的一个量。它描述了在某一方向上、单位投影面积、单位立体角内的光能。**摄像机像素记录的本质就是 Radiance。**
+- **辐射率 (Radiance, $L$)**：这是**最重要**的一个量。它描述了在某一方向上、单位投影面积、单位立体角内的光能。**摄像机像素记录的本质就是 Radiance。**也就是单位平面上忘某个方向辐射出的单位立体角内的光能
 
 
 
+# Lecture15课程-光线追踪3
+
+## 1. 渲染方程 (The Rendering Equation)
+
+- **Why (背景与初衷)**：Whitted-Style 光线追踪虽然能处理反射和折射，但它对漫反射的处理过于简化（只计算一次直接光照），且无法处理“颜色透射（Color Bleeding）”或复杂的全局光照。我们需要一个在物理上完全正确的模型来统一描述光能在场景中的传输。
+- **How (实现思路)**：将点的出射辐射度（Radiance）视为两部分之和：点自身发出的光，以及对半球范围内所有入射光线进行反射后的贡献总和。
+- **What (实现细节)**：
+  $$L_o(p, \omega_o) = L_e(p, \omega_o) + \int_{\Omega^+} L_i(p, \omega_i) f_r(p, \omega_i, \omega_o) \cos\theta_i d\omega_i$$
+  - **$L_o$ (Outgoing Radiance)**：从点 $p$ 沿 $\omega_o$ 方向发出的光。
+  - **$L_e$ (Emissive Radiance)**：物体自身的发光量。
+  - **$f_r$ (BRDF)**：决定了光线打到点 $p$ 后如何分布，是入射强度与出射强度的比例。
+  - **$\cos\theta_i$**：入射光与法线的夹角余弦，体现了 Lambert's Cosine Law。
+  - **数学本质**：这是一个**二类 Fredholm 积分方程**，意味着 $L$ 同时出现在等号两边，可以通过算子（Operator）形式表示为 $L = E + KL$。
+
+## 2. 蒙特卡洛积分 (Monte Carlo Integration)
+
+- **Why (背景与初衷)**：渲染方程包含一个复杂的半球积分，在复杂的场景下无法求出解析解（Analytical Solution）。为了计算这个积分，我们需要一种通用的数值近似方法。
+- **How (实现思路)**：通过在积分域内随机采样，计算样本点的函数值，并对其加权平均来近似整个积分的值。采样点越多，结果越接近真实值。
+- **What (实现细节)**：
+  $$\int f(x)dx \approx \frac{1}{N} \sum_{i=1}^{N} \frac{f(x_i)}{p(x_i)}$$
+  - **无偏估计 (Unbiased)**：采样平均值的期望等于积分的真实值。
+  - **收敛速度**：误差随样本数 $N$ 的增加以 $O(1/\sqrt{N})$ 速度下降。
+  - **PDF**：概率密度函数。如果采样点在积分域内是均匀分布的，则 $p(x) = 1/(b-a)$。
+
+## 3. 路径追踪 (Path Tracing)
+
+- **Why (背景与初衷)**：Whitted-Style 会产生“光线爆炸”（每次弹射分裂出多条光线），计算量呈指数增长。我们需要一种计算效率可控且物理正确的方法。
+- **How (实现思路)**：将渲染方程与蒙特卡洛积分结合。为了防止光线爆炸，每次弹射只随机选择**一个**方向（N=1）。为了解决无限递归问题，引入“俄罗斯轮盘赌”机制。
+- **What (实现细节)**：
+  - **1. 算法逻辑（核心伪代码）**：
+    ```
+    shade(p, wo):
+        # 1. 贡献自光源 (Direct Illumination)
+        L_dir = 采样光源(p, wo) 
+        # 2. 贡献自其他物体 (Indirect Illumination)
+        L_indir = 0
+        Test Russian Roulette (P_RR)
+        if Success:
+            wi = sample(Hemisphere)
+            L_indir = shade(q, -wi) * fr * cos / p(wi) / P_RR
+        return L_dir + L_indir
+    ```
+  - **2. 俄罗斯轮盘赌 (RR)**：设定一个生存概率 $P$。
+    - 如果随机数 $rand < P$，则继续追踪，结果需除以 $P$ 以保证期望不变。
+    - 否则停止追踪。
+  - **3. 光源采样 (Sampling Light Source)**：为了提高效率，直接在光源表面面积 $A$ 上采样，而不是在半球立体角 $\omega$ 上盲目采样。需要进行变量替换：
+    $$d\omega = \frac{dA \cos\theta'}{|x'-p|^2}$$
+    由此将积分域从半球转向光源表面。
