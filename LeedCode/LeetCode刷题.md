@@ -445,34 +445,36 @@ public:
 
 <img src="C:\Users\Oilcake\AppData\Roaming\Typora\typora-user-images\image-20260111200202814.png" alt="image-20260111200202814" style="zoom:80%;" />
 
-解题思路：使用一个数组先将matrix复制出来，然后遍历matrix遇到0就在copy中将同行同列的元素全部置零，最后再将copy赋值回matrix即可。
+解题思路：第一遍循环遍历找出需要置零的行列号，然后第二遍遍历依据行列号来判断是否需要置零
 
 ```C++
 class Solution {
 public:
     void setZeroes(vector<vector<int>>& matrix) {
-        vector<vector<int>> copy=matrix;
-        int l=matrix[0].size();
-        int h=matrix.size();
-        for(int i=0;i<h;i++)
+        int r = matrix.size(),l = matrix[0].size();
+
+        //使用两个数组表示该行或该列是否应该为0
+        vector<int> row(r),list(l);
+        for(int i=0;i<r;i++)
         {
             for(int j=0;j<l;j++)
             {
                 if(matrix[i][j]==0)
                 {
-                    //将i行j列的元素全部置0
-                    for(int x=0;x<l;x++)
-                    {
-                        copy[i][x]=0;
-                    }
-                    for(int x=0;x<h;x++)
-                    {
-                        copy[x][j]=0;
-                    }
+                    row[i] = list[j] = 1;
                 }
             }
         }
-        matrix=copy;
+        for(int i=0;i<r;i++)
+        {
+            for(int j=0;j<l;j++)
+            {
+                if(row[i]==1 || list[j]==1)
+                {
+                    matrix[i][j] = 0;
+                }
+            }
+        }
     }
 };
 ```
@@ -2563,7 +2565,7 @@ public:
 };
 ```
 
-# 字串
+# 子串
 
 ![image-20260111154933748](C:\Users\Oilcake\AppData\Roaming\Typora\typora-user-images\image-20260111154933748.png)
 

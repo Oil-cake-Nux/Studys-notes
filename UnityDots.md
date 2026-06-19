@@ -134,6 +134,7 @@ Unity 的 EntityManager 会追踪所有实体的“组件组合”，每一种�
 
 - ECS 会把**同一个 Archetype 的实体**放在同一种内存布局的 **Chunk** 里（连续内存块）。
 - 当某个 archetype 的 chunk 满了，EntityManager 会创建新 chunk；chunk 里最后一个实体被移走时 chunk 会销毁。
+  <img src="D:\Documentation\uinty笔记\assets\image-20260603170359697.png" alt="image-20260603170359697" style="zoom: 80%;" />
 
 **为什么你会经常听到“结构性改变很贵”？**
 
@@ -520,9 +521,31 @@ state.EntityManager.AddComponent(q, typeof(DestroyEntityFlag));
 
 作用：为指向整个 World 中“所有实体的 T 组件存储”的访问句柄，如下方所示PlayerLookup就可以当作整个PlayerTag集合的访问入口。
 
+- 更简单的理解是把它理解为字典，Key值就是Entity
+
 ```c#
-public ComponentLookup<PlayerTag> PlayerLookup;
-public ComponentLookup<EnemyCooldownExpirationTimestamp> CooldownLookup;
+//变量的声明
+ComponentLookup<ASPathfindingRequester> AllRequesters;
+ComponentLookup<LocalTransform> AllLocalTransforms;
+ComponentLookup<ASPathfindingResult> AllPathfindingResults;
+
+[BurstCompile]
+public void OnCreate(ref SystemState state)
+{
+    	//变量的初始化
+       AllRequesters = state.GetComponentLookup<ASPathfindingRequester>();
+       AllPathfindingResults = state.GetComponentLookup<ASPathfindingResult>(true); // 只读
+       AllLocalTransforms = state.GetComponentLookup<LocalTransform>(true);         // 只读
+}
+//然后就可以通过AllRequesters[entitya],来获取entitya的AllRequesters组件了
+//注：虽然你在 `OnCreate` 实例化了它，但**不能直接用**。因为 ECS 的内存布局是动态变化的。你必须在每次使用它的那一帧的 `OnUpdate` 里，先调用下面这行代码：
+// 在 OnUpdate 中更新它的内部数据指针
+AllRequesters.Update(ref state); 
+
+///
+///
+public ComponentLookup<PlayerTag> PlayerLookup = SystemAPI.GetComponentLookup<PlayerTag>();
+public ComponentLookup<EnemyCooldownExpirationTimestamp> CooldownLookup = SystemAPI.GetComponentLookup<EnemyCooldownExpirationTimestamp>();
 
 //以实体collisionEvent.EntityA为key查找集合中的PlayerTag组件，也就是查找实体中的组件。
 PlayerLookup.HasComponent(collisionEvent.EntityA)
@@ -531,9 +554,11 @@ PlayerLookup.HasComponent(collisionEvent.EntityA)
 CooldownLookup.SetComponentEnabled(enemyEntity, true);
 ```
 
+
+
 ## SystemAPI
 
-1）、API 1：`SystemAPI.GetSingleton<T>()`
+1）API 1：`SystemAPI.GetSingleton<T>()`
 
 - **核心作用**：DOTS 中用于**获取场景 / 世界中「唯一存在」的单例组件（Singleton Component）的专用 API**，返回`T`类型的组件实例（值拷贝，无 GC 开销）。
 - **关键特性**：
