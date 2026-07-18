@@ -130,6 +130,14 @@ GUI：GraphicalUserInterface就是图形用户接口
 
 - 下边是图片经过**傅里叶变换（Fourier Transform）后得到的频域（频率域）**，也可称之为**频谱域（傅里叶域 / 空间频域）**，在信号处理语境中也常直接称其为**频谱（傅里叶频谱 / 空间频谱）**。
 
+# Lecture3课程大佬笔记
+
+：[GAMES101 Lecture 3 Transformation | Doraemonzzz](https://doraemonzzz.com/2022/09/12/2022-9-12-GAMES101-Lecture-3-Transformation/)
+
+# Lecture4课程大佬笔记
+
+[GAMES101 Lecture 4 Transformation Cont | Doraemonzzz](https://doraemonzzz.com/2022/09/14/2022-9-14-GAMES101-Lecture-4-Transformation-Cont/)
+
 # Lecture7课程大佬笔记
 
 ：[GAMES101 Lecture 7 Shading 1 (Illumination Shading and Graphics Pipeline) | Doraemonzzz](https://doraemonzzz.com/2022/10/11/2022-10-11-GAMES101-Lecture-7-Shading-1-(Illumination-Shading-and-Graphics-Pipeline)/)

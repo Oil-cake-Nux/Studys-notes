@@ -1507,6 +1507,22 @@ public:
 
 # 回溯
 
+### 模板
+
+```c++
+void backtracking(参数) {
+    if (终止条件) {
+        存放结果;
+        return;
+    }
+    for (选择 : 本层集合中的元素) {
+        处理节点;
+        backtracking(路径, 选择列表); // 递归
+        撤销处理; // 回溯
+    }
+}
+```
+
 ## 1、子集
 
 <img src="C:\Users\Oilcake\AppData\Roaming\Typora\typora-user-images\image-20260114200902792.png" alt="image-20260114200902792" style="zoom:80%;" />
